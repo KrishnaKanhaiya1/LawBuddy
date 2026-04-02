@@ -1,0 +1,105 @@
+EMPLOYMENT AGREEMENT
+
+This Employment Agreement ("Agreement") is made and entered into effective as of March 1, 2024, by and between:
+
+Employer: TechNova Solutions Inc., a Delaware corporation with its principal place of business at 8900 Innovation Drive, Suite 500, San Jose, CA 95134 ("Company").
+
+Employee: Priya Venkataraman, an individual currently residing at 2415 Maple Avenue, Sunnyvale, CA 94086 ("Employee").
+
+RECITALS
+
+The Company desires to employ Employee and Employee desires to accept employment with the Company on the terms and conditions set forth in this Agreement.
+
+ARTICLE 1 – POSITION AND DUTIES
+
+1.1 Position. Employee is hereby employed as Senior Software Engineer, reporting directly to the Vice President of Engineering. Employee's primary work location shall be the Company's San Jose headquarters, with remote work permitted up to three (3) days per week.
+
+1.2 Duties. Employee shall perform all duties and responsibilities customarily associated with the position, including but not limited to: designing and implementing software systems, conducting code reviews, mentoring junior engineers, participating in architectural decisions, and contributing to technical documentation. Employee shall also perform such other duties as may be reasonably assigned by the Company from time to time.
+
+1.3 Exclusive Service. During the term of employment, Employee shall devote substantially all of Employee's business time, attention, and efforts to the performance of duties under this Agreement. Employee shall not engage in any other employment, consulting, or business activities that would conflict with or detract from Employee's obligations to the Company without prior written consent.
+
+ARTICLE 2 – COMPENSATION AND BENEFITS
+
+2.1 Base Salary. The Company shall pay Employee an annual base salary of One Hundred Eighty-Five Thousand Dollars ($185,000.00), payable in accordance with the Company's standard payroll practices, less applicable withholdings and deductions. The base salary shall be reviewed annually and may be adjusted at the Company's discretion.
+
+2.2 Signing Bonus. Employee shall receive a one-time signing bonus of Twenty Thousand Dollars ($20,000.00), payable within thirty (30) days of the Commencement Date. If Employee voluntarily terminates employment within twelve (12) months of the Commencement Date, Employee shall repay the signing bonus in full.
+
+2.3 Annual Bonus. Employee shall be eligible for an annual performance bonus of up to twenty percent (20%) of base salary, based on individual performance and Company performance metrics. Bonus determinations shall be made at the sole discretion of the Company and shall be paid within sixty (60) days following the end of each fiscal year.
+
+2.4 Equity Compensation. Employee shall be granted stock options to purchase Fifteen Thousand (15,000) shares of the Company's common stock at a per-share exercise price equal to the fair market value on the date of grant. The options shall vest over a four-year period, with twenty-five percent (25%) vesting on the first anniversary of the Commencement Date and the remainder vesting in equal monthly installments over the subsequent thirty-six (36) months based on continuous employment.
+
+2.5 Benefits. Employee shall be entitled to participate in all benefit plans offered by the Company to similarly situated employees, including health insurance (medical, dental, vision), 401(k) retirement plan with Company match up to four percent (4%), life insurance, disability insurance, and paid time off.
+
+2.6 Paid Time Off. Employee shall accrue twenty (20) days of paid time off per year, in addition to Company-observed holidays. Unused PTO may be carried over up to a maximum of ten (10) days.
+
+ARTICLE 3 – CONFIDENTIALITY
+
+3.1 Confidential Information. Employee acknowledges that during employment, Employee will have access to and become acquainted with trade secrets, proprietary information, and confidential information belonging to the Company ("Confidential Information"). Confidential Information includes but is not limited to: source code, algorithms, technical specifications, product roadmaps, customer lists, business strategies, financial data, pricing information, vendor agreements, and employee information.
+
+3.2 Non-Disclosure. Employee agrees to hold all Confidential Information in strict confidence and not to disclose, publish, or otherwise reveal any Confidential Information to any third party during or after Employee's employment, except as required in the performance of Employee's duties or as authorized in writing by the Company.
+
+3.3 Return of Materials. Upon termination of employment for any reason, Employee shall immediately return to the Company all documents, files, equipment, and materials containing or relating to Confidential Information.
+
+ARTICLE 4 – INTELLECTUAL PROPERTY
+
+4.1 Work Product. All inventions, discoveries, designs, developments, improvements, copyrightable works, trade secrets, and other intellectual property that Employee makes, conceives, reduces to practice, or develops during employment, whether or not during working hours, that relate to the Company's business or result from the use of Company resources, shall be the sole and exclusive property of the Company ("Work Product").
+
+4.2 Assignment. Employee hereby assigns and transfers to the Company all right, title, and interest in and to all Work Product. Employee agrees to execute all documents and take all actions reasonably necessary to perfect the Company's ownership of such Work Product.
+
+4.3 Prior Inventions. Employee has disclosed to the Company a complete list of all inventions that Employee owns or has an interest in prior to the Commencement Date ("Prior Inventions"), which are listed in Exhibit A attached hereto. If no such list is attached, Employee represents that there are no Prior Inventions.
+
+ARTICLE 5 – NON-COMPETITION AND NON-SOLICITATION
+
+5.1 Non-Competition. During employment and for a period of twelve (12) months following termination, Employee shall not directly or indirectly engage in, have any ownership interest in, or participate in any business that competes with the Company's primary business within the State of California. This provision shall be enforceable only to the extent permitted by applicable law.
+
+5.2 Non-Solicitation of Employees. For a period of eighteen (18) months following termination of employment, Employee shall not directly or indirectly solicit, recruit, or attempt to hire any employee of the Company or encourage any employee to leave the Company's employ.
+
+5.3 Non-Solicitation of Clients. For a period of twelve (12) months following termination, Employee shall not directly or indirectly solicit or attempt to divert the business of any customer or client of the Company with whom Employee had material contact during the last twelve (12) months of employment.
+
+ARTICLE 6 – TERMINATION
+
+6.1 At-Will Employment. Employment under this Agreement is at-will. Either party may terminate this Agreement at any time, with or without cause, and with or without notice, subject to the provisions below.
+
+6.2 Termination Without Cause. If the Company terminates Employee's employment without Cause (as defined below), the Company shall provide Employee with:
+    (a) Continued payment of base salary for six (6) months following termination;
+    (b) Company-paid COBRA continuation coverage for six (6) months;
+    (c) Acceleration of vesting for any equity awards that would have vested within six (6) months of termination.
+
+6.3 Termination for Cause. The Company may terminate Employee's employment immediately for Cause, defined as:
+    (a) Material breach of this Agreement or Company policies;
+    (b) Conviction of, or plea of guilty to, a felony or crime of moral turpitude;
+    (c) Willful misconduct or gross negligence in the performance of duties;
+    (d) Fraud, dishonesty, or misappropriation of Company assets;
+    (e) Continued failure to perform duties after written notice and thirty (30) days to cure.
+
+6.4 Voluntary Resignation. Employee may resign at any time by providing at least thirty (30) days written notice to the Company. The Company may, at its discretion, waive all or part of the notice period.
+
+6.5 Effect of Termination. Upon termination for any reason, Employee's obligations under Articles 3, 4, and 5 shall survive and remain in full force and effect.
+
+ARTICLE 7 – DISPUTE RESOLUTION
+
+7.1 Arbitration. Any dispute arising out of or relating to this Agreement shall be settled by binding arbitration administered by JAMS in Santa Clara County, California, in accordance with its Employment Arbitration Rules. The arbitrator's decision shall be final and binding, and judgment upon the award may be entered in any court of competent jurisdiction.
+
+7.2 Attorneys' Fees. In any legal proceeding arising under this Agreement, the prevailing party shall be entitled to recover its reasonable attorneys' fees and costs.
+
+ARTICLE 8 – GENERAL PROVISIONS
+
+8.1 Governing Law. This Agreement shall be governed by the laws of the State of California, without regard to conflicts of law principles.
+
+8.2 Entire Agreement. This Agreement, together with any exhibits attached hereto, constitutes the entire agreement between the parties.
+
+8.3 Amendments. No amendment or modification of this Agreement shall be valid unless made in writing and signed by both parties.
+
+8.4 Assignment. Employee may not assign this Agreement. The Company may assign this Agreement to any successor or affiliate.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first set forth above.
+
+EMPLOYER: TechNova Solutions Inc.
+By: ___________________________
+Name: Michael S. Harrington
+Title: Chief Executive Officer
+Date: March 1, 2024
+
+EMPLOYEE: Priya Venkataraman
+By: ___________________________
+Date: March 1, 2024

@@ -1,0 +1,91 @@
+MEMORANDUM OF LAW
+
+TO:      Senior Partner, Litigation Division
+FROM:    Associate Attorney, Research Department
+DATE:    January 22, 2024
+RE:      Hartfield v. Greenway Properties – Breach of Contract and Negligence
+
+CASE OVERVIEW
+
+This memorandum provides a legal analysis of the claims arising in Hartfield v. Greenway Properties, Case No. 2024-CV-03847, filed in the Superior Court of California, County of San Diego. The plaintiff, Margaret Hartfield, has brought claims against Greenway Properties Inc. for breach of contract and negligence relating to a commercial property renovation project.
+
+STATEMENT OF FACTS
+
+On June 15, 2023, Margaret Hartfield ("Plaintiff") entered into a Construction Services Agreement with Greenway Properties Inc. ("Defendant") for the renovation of a 4,500 square foot commercial space located at 2900 Pacific Highway, San Diego, CA 92101. The total contract price was $847,000, with the project scheduled for completion by November 30, 2023.
+
+The scope of work included structural reinforcement of the second floor, installation of a new HVAC system, complete electrical rewiring, plumbing upgrades, and interior finishing including custom millwork. The contract specified that all work would be performed in accordance with applicable building codes and industry standards, and that Defendant would obtain all necessary permits.
+
+Plaintiff made progress payments totaling $635,250 (75% of the contract price) through October 2023. However, several significant issues arose during the project:
+
+1. Structural Work Deficiencies: An independent structural engineer, Dr. Thomas Weiland, inspected the premises on December 4, 2023, and identified that the second-floor reinforcement used Grade 40 steel rebar instead of the Grade 60 rebar specified in the approved structural plans. Dr. Weiland's report concluded that this substitution reduced the load-bearing capacity of the second floor by approximately 35%, creating a potential safety hazard.
+
+2. Permitting Failures: Plaintiff discovered on November 15, 2023, that Defendant had not obtained the required electrical permit from the City of San Diego. As a result, all electrical work was performed without inspection, and the city subsequently issued a stop-work order on December 10, 2023.
+
+3. Delay and Abandonment: As of December 15, 2023, the project was only 60% complete despite the contractual completion date having passed. Defendant's crew left the site on December 8, 2023, and has not returned. Defendant's project manager, Richard Torres, has not responded to communications since December 12, 2023.
+
+4. Water Damage: Due to the incomplete state of the roof and exterior waterproofing, heavy rains on December 20-22, 2023, caused significant water infiltration, damaging completed interior work, custom millwork, and stored materials. Plaintiff's insurance adjuster estimated the water damage at $127,500.
+
+LEGAL ANALYSIS
+
+I. BREACH OF CONTRACT
+
+A. Elements of the Claim
+
+Under California law, a breach of contract claim requires: (1) the existence of a valid contract; (2) plaintiff's performance or excuse for nonperformance; (3) defendant's breach; and (4) resulting damages. Oasis West Realty, LLC v. Goldman (2011) 51 Cal.4th 811, 821.
+
+B. Application to Facts
+
+The Construction Services Agreement constitutes a valid, enforceable contract. Plaintiff has substantially performed her obligations by making progress payments as required. Defendant has breached the contract in multiple material respects:
+
+First, by substituting inferior materials (Grade 40 rebar for Grade 60), Defendant failed to perform the work in accordance with the approved plans, constituting a material breach of the express contract terms.
+
+Second, Defendant's failure to obtain required permits violated both express contractual obligations and implied warranties of workmanlike performance under California Civil Code Section 1770.
+
+Third, Defendant's failure to complete the project by the contractual deadline and subsequent abandonment of the worksite constitute a material breach excusing Plaintiff's further performance.
+
+C. Damages
+
+Plaintiff's contract damages include:
+- Cost to remediate structural deficiencies: $185,000 (estimated by independent contractor Marshall Construction)
+- Cost to complete remaining work: $423,000
+- Water damage to completed work and materials: $127,500
+- Lost rental income during delay (January-March 2024): $36,000/month x 3 = $108,000
+- Permit compliance and re-inspection fees: $12,500
+- Total estimated contract damages: $856,000
+
+II. NEGLIGENCE
+
+A. Elements
+
+A negligence claim requires: (1) a legal duty of care; (2) breach of that duty; (3) proximate causation; and (4) resulting damages. Ladd v. County of San Mateo (1996) 12 Cal.4th 913, 917.
+
+B. Application
+
+Defendant, as a licensed contractor, owed a duty of care to perform work in a safe and workmanlike manner consistent with applicable codes and standards. The use of substandard materials in structural applications when the plans specified superior materials constitutes a breach of this duty. This breach created a condition that, if not remediated, poses a risk of structural collapse, which constitutes a foreseeable risk of harm.
+
+Furthermore, the failure to obtain required permits and the resulting lack of code inspections demonstrates a disregard for safety regulations that endangers future occupants and visitors to the premises.
+
+III. POTENTIAL DEFENSES
+
+Defendant may argue:
+1. Substantial Performance: That the work completed constitutes substantial performance excusing minor deviations. However, substitution of structural materials that reduces load-bearing capacity by 35% is not a minor deviation but a material deficiency.
+
+2. Waiver or Estoppel: That Plaintiff's continued payments after learning of issues constitutes waiver. This is unlikely to succeed given that payments were made before deficiencies were discovered.
+
+3. Force Majeure: That weather delays excused the late completion. The contract does not contain a force majeure clause, and in any event, the delay and abandonment preceded the weather events.
+
+RECOMMENDATIONS
+
+1. File a motion for preliminary injunction to prevent Defendant from dissipating assets, given the magnitude of damages and Defendant's apparent cessation of operations.
+
+2. Engage forensic accountant to trace Plaintiff's payments and identify Defendant's current financial position.
+
+3. File a complaint with the Contractors State License Board regarding Defendant's failure to obtain permits and use of substandard materials.
+
+4. Pursue both breach of contract and negligence claims simultaneously, as they provide complementary theories of recovery and different damage measures.
+
+5. Consider adding Richard Torres individually as a defendant under the alter ego doctrine if evidence supports piercing the corporate veil.
+
+CONCLUSION
+
+The facts strongly support both breach of contract and negligence claims against Greenway Properties Inc. Plaintiff's total damages, including contract damages and potential consequential damages, are estimated to exceed $856,000. The case presents favorable facts for plaintiff given the documented material substitutions, permit violations, and project abandonment. We recommend proceeding with litigation promptly to preserve evidence and prevent further dissipation of defendant's assets.

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LawBuddy — AI-powered legal document retrieval and knowledge indexing system. Upload case documents, ask questions, get cited answers.">
+    <title>LawBuddy — AI Knowledge Indexing System</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+    <link rel="stylesheet" href="/static/style.css?v=2">
+</head>
+<body>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <header>
+        <div class="header-brand">
+            <div class="logo-icon">⚖️</div>
+            <div>
+                <h1>LawBuddy</h1>
+                <p class="header-subtitle">AI-Powered Legal Document Retrieval</p>
+            </div>
+        </div>
+        <div class="header-status">
+            <div class="status-indicator">
+                <span class="status-dot" id="api-dot"></span>
+                <span id="api-status-text">Checking...</span>
+            </div>
+            <div class="status-indicator">
+                <span>📄</span>
+                <span id="chunk-count">0 chunks indexed</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <!-- Upload Panel -->
+            <section class="panel" id="upload-panel">
+                <div class="panel-title">
+                    <span class="icon">📤</span> Upload Documents
+                </div>
+                <div class="upload-zone" id="drop-zone">
+                    <input type="file" id="file-input" multiple accept=".pdf,.txt,.csv,.xlsx,.xls" class="visually-hidden">
+                    <div class="upload-icon">📁</div>
+                    <p>Click here or drag & drop files</p>
+                    <p class="upload-hint">PDF, TXT, CSV, Excel — max 20MB</p>
+                </div>
+                <div id="upload-status"></div>
+            </section>
+
+            <!-- Indexed Documents Panel -->
+            <section class="panel" id="docs-panel">
+                <div class="panel-title">
+                    <span class="icon">📚</span> Indexed Documents
+                </div>
+                <div id="doc-list-inner"><em>No documents uploaded yet.</em></div>
+
+                <div class="index-stats" id="index-stats" style="display:none">
+                    <div class="stat-card">
+                        <span class="stat-value" id="stat-chunks">0</span>
+                        <span class="stat-label">Chunks</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-value" id="stat-dim">384</span>
+                        <span class="stat-label">Vector Dim</span>
+                    </div>
+                </div>
+
+                <button id="clear-btn" class="btn-danger" style="display:none">🗑 Clear All Documents</button>
+            </section>
+
+            <!-- Query History -->
+            <section class="panel" id="history-panel">
+                <div class="panel-title">
+                    <span class="icon">🕒</span> Query History
+                </div>
+                <div class="history-list" id="history-list">
+                    <div class="empty-state">
+                        <p>Your queries will appear here.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Content Area -->
+        <div class="content">
+            <!-- Query Panel -->
+            <section class="panel" id="query-panel">
+                <div class="panel-title">
+                    <span class="icon">💬</span> Ask a Question
+                </div>
+                <div class="query-box">
+                    <textarea id="query-input" rows="3" placeholder="e.g. What are the termination conditions in the lease agreement?"></textarea>
+                    <button id="ask-btn" class="btn-primary">
+                        <span>Ask</span>
+                        <span>→</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Pipeline Flow Visualization -->
+            <div class="pipeline-flow" id="pipeline-flow" style="display:none">
+                <div class="pipeline-stage" data-stage="upload" id="stage-upload">
+                    <span class="stage-icon">📤</span>
+                    <span>Upload</span>
+                    <span class="stage-time"></span>
+                </div>
+                <span class="pipeline-arrow">→</span>
+                <div class="pipeline-stage" data-stage="extract" id="stage-extract">
+                    <span class="stage-icon">📜</span>
+                    <span>Extract</span>
+                    <span class="stage-time"></span>
+                </div>
+                <span class="pipeline-arrow">→</span>
+                <div class="pipeline-stage" data-stage="chunk" id="stage-chunk">
+                    <span class="stage-icon">✂️</span>
+                    <span>Chunk</span>
+                    <span class="stage-time"></span>
+                </div>
+                <span class="pipeline-arrow">→</span>
+                <div class="pipeline-stage" data-stage="embed" id="stage-embed">
+                    <span class="stage-icon">🧬</span>
+                    <span>Embed</span>
+                    <span class="stage-time"></span>
+                </div>
+                <span class="pipeline-arrow">→</span>
+                <div class="pipeline-stage" data-stage="retrieve" id="stage-retrieve">
+                    <span class="stage-icon">🔍</span>
+                    <span>Retrieve</span>
+                    <span class="stage-time"></span>
+                </div>
+                <span class="pipeline-arrow">→</span>
+                <div class="pipeline-stage" data-stage="generate" id="stage-generate">
+                    <span class="stage-icon">🤖</span>
+                    <span>Generate</span>
+                    <span class="stage-time"></span>
+                </div>
+            </div>
+
+            <!-- Answer Section -->
+            <section class="panel" id="answer-section" style="display:none">
+                <div class="answer-header">
+                    <div class="panel-title" style="margin-bottom:0">
+                        <span class="icon">✨</span> Answer
+                    </div>
+                    <span class="answer-badge">AI Generated</span>
+                </div>
+                <div id="answer-text"></div>
+            </section>
+
+            <!-- Transparency Panel -->
+            <section class="panel" id="transparency-panel" style="display:none">
+                <div class="panel-title">
+                    <span class="icon">🔬</span> System Transparency
+                </div>
+                <div class="tabs">
+                    <button class="tab active" data-tab="chunks-tab">Retrieved Chunks</button>
+                    <button class="tab" data-tab="pipeline-tab">Pipeline Log</button>
+                    <button class="tab" data-tab="prompt-tab">LLM Prompt</button>
+                </div>
+
+                <div id="chunks-tab" class="tab-content active">
+                    <div id="chunks-list"></div>
+                </div>
+                <div id="pipeline-tab" class="tab-content">
+                    <pre id="pipeline-log"></pre>
+                </div>
+                <div id="prompt-tab" class="tab-content">
+                    <pre id="prompt-text"></pre>
+                </div>
+            </section>
+
+            <!-- Upload Pipeline Log -->
+            <section class="panel" id="upload-log-panel" style="display:none">
+                <div class="panel-title">
+                    <span class="icon">📊</span> Document Processing Log
+                </div>
+                <pre id="upload-pipeline-log"></pre>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>LawBuddy — Built for AI Knowledge Indexing Assessment. Transparent document processing, retrieval, and answer generation.</p>
+    </footer>
+
+    <script src="/static/app.js?v=2"></script>
+</body>
+</html>
