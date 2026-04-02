@@ -8,6 +8,8 @@ I chose to build each pipeline component from scratch rather than wrapping a fra
 
 ## Architecture
 
+**[View Interactive System Design Diagram on Whimsical](https://whimsical.com/lawbuddy-rag-system-architecture-RCUQ68gC1iMxpghnhq7M54)**
+
 The system follows a linear pipeline:
 
 ```
