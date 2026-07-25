@@ -1,0 +1,107 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement ("Agreement") is entered into as of February 10, 2024 ("Effective Date"), by and between:
+
+Party A: Orion Data Systems LLC, a Delaware limited liability company, with offices at 1500 Market Street, Suite 2200, Philadelphia, PA 19102 ("Orion").
+
+Party B: Cascade Analytics Inc., a Washington corporation, with offices at 7700 NE Ambassador Place, Suite 400, Portland, OR 97220 ("Cascade").
+
+Each individually referred to as a "Party" and collectively as the "Parties."
+
+RECITALS
+
+WHEREAS, the Parties wish to explore a potential business relationship involving the integration of data analytics platforms and cloud infrastructure services (the "Purpose"); and
+
+WHEREAS, in connection with the Purpose, each Party may disclose to the other certain confidential and proprietary information; and
+
+WHEREAS, the Parties desire to establish the terms under which such information will be disclosed and protected.
+
+NOW, THEREFORE, in consideration of the mutual promises and covenants contained herein, the Parties agree as follows:
+
+1. DEFINITION OF CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" means any and all non-public information, in any form or medium, disclosed by one Party (the "Disclosing Party") to the other Party (the "Receiving Party") that is designated as confidential or that, given the nature of the information or the circumstances of disclosure, reasonably should be understood to be confidential. Confidential Information includes, without limitation:
+
+    (a) Technical Information: source code, object code, software architecture, algorithms, data models, system designs, network configurations, security protocols, API specifications, and technical documentation;
+
+    (b) Business Information: business plans, financial projections, revenue data, pricing models, marketing strategies, customer lists, vendor relationships, partnership agreements, and merger or acquisition plans;
+
+    (c) Research and Development: product roadmaps, prototypes, experimental results, testing methodologies, patent applications (unpublished), and invention disclosures;
+
+    (d) Personnel Information: employee compensation data, organizational structures, hiring plans, and performance evaluations.
+
+1.2 Confidential Information shall not include information that:
+    (a) is or becomes publicly available through no fault of the Receiving Party;
+    (b) was known to the Receiving Party prior to disclosure, as demonstrated by written records;
+    (c) is independently developed by the Receiving Party without reference to the Confidential Information;
+    (d) is rightfully obtained by the Receiving Party from a third party without restriction on disclosure.
+
+2. OBLIGATIONS OF THE RECEIVING PARTY
+
+2.1 Non-Disclosure. The Receiving Party shall not disclose any Confidential Information to any third party without the prior written consent of the Disclosing Party, except to its employees, officers, directors, advisors, and contractors who have a need to know and who are bound by confidentiality obligations no less restrictive than those set forth herein.
+
+2.2 Standard of Care. The Receiving Party shall protect the Confidential Information using the same degree of care it uses to protect its own confidential information, but in no event less than a reasonable degree of care.
+
+2.3 Permitted Use. The Receiving Party shall use the Confidential Information solely for the Purpose described herein and for no other purpose.
+
+2.4 No Reverse Engineering. The Receiving Party shall not reverse engineer, disassemble, decompile, or otherwise attempt to derive the source code, structure, or design of any software, technology, or product provided as Confidential Information.
+
+3. COMPELLED DISCLOSURE
+
+3.1 If the Receiving Party is compelled by law, regulation, or legal proceeding to disclose Confidential Information, the Receiving Party shall, to the extent legally permissible, provide the Disclosing Party with prompt written notice of such requirement so that the Disclosing Party may seek a protective order or other appropriate remedy. The Receiving Party shall disclose only that portion of the Confidential Information that is legally required and shall make reasonable efforts to obtain confidential treatment for such disclosure.
+
+4. TERM AND TERMINATION
+
+4.1 Term. This Agreement shall remain in effect for a period of two (2) years from the Effective Date, unless earlier terminated by either Party upon thirty (30) days written notice to the other Party.
+
+4.2 Survival of Obligations. The obligations of confidentiality and non-use set forth in this Agreement shall survive the termination or expiration of this Agreement for a period of three (3) years following such termination or expiration.
+
+4.3 Return or Destruction. Upon termination of this Agreement or upon the Disclosing Party's written request, the Receiving Party shall promptly return or destroy all Confidential Information in its possession, including all copies, extracts, and summaries thereof, and shall provide written certification of such return or destruction within fifteen (15) days.
+
+5. INTELLECTUAL PROPERTY
+
+5.1 No License. Nothing in this Agreement shall be construed as granting any license or right to the Receiving Party under any patent, copyright, trademark, trade secret, or other intellectual property right of the Disclosing Party, whether by implication, estoppel, or otherwise.
+
+5.2 Ownership. All Confidential Information remains the exclusive property of the Disclosing Party. The Receiving Party acquires no rights in the Confidential Information except the limited right to use it for the Purpose.
+
+6. REMEDIES
+
+6.1 Injunctive Relief. The Parties acknowledge that any breach of this Agreement may cause irreparable harm to the Disclosing Party for which monetary damages would be an inadequate remedy. Accordingly, the Disclosing Party shall be entitled to seek injunctive or other equitable relief to prevent any actual or threatened breach of this Agreement, without the necessity of proving actual damages or posting a bond.
+
+6.2 Cumulative Remedies. The rights and remedies provided herein are cumulative and are in addition to any other rights and remedies available at law or in equity.
+
+7. LIMITATION OF LIABILITY
+
+7.1 EXCEPT FOR BREACHES OF CONFIDENTIALITY OBLIGATIONS, NEITHER PARTY SHALL BE LIABLE TO THE OTHER PARTY FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, OR EXEMPLARY DAMAGES ARISING OUT OF OR RELATED TO THIS AGREEMENT, REGARDLESS OF WHETHER SUCH DAMAGES WERE FORESEEABLE.
+
+7.2 The aggregate liability of either Party under this Agreement shall not exceed Five Hundred Thousand Dollars ($500,000.00).
+
+8. GENERAL PROVISIONS
+
+8.1 Governing Law. This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to its conflict of law provisions.
+
+8.2 Dispute Resolution. Any dispute arising out of this Agreement shall be resolved by binding arbitration in Wilmington, Delaware, pursuant to the Commercial Arbitration Rules of the American Arbitration Association.
+
+8.3 Entire Agreement. This Agreement constitutes the entire agreement between the Parties with respect to the subject matter hereof and supersedes all prior oral and written understandings.
+
+8.4 Severability. If any provision of this Agreement is found to be invalid or unenforceable, the remaining provisions shall remain in full force and effect.
+
+8.5 No Waiver. A Party's failure to enforce any provision of this Agreement shall not constitute a waiver of such provision or of any other provision.
+
+8.6 Counterparts. This Agreement may be executed in counterparts, each of which shall be deemed an original and all of which together shall constitute one and the same instrument.
+
+8.7 Assignment. Neither Party may assign this Agreement without the prior written consent of the other Party, except in connection with a merger, acquisition, or sale of substantially all of its assets.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date.
+
+ORION DATA SYSTEMS LLC
+By: ___________________________
+Name: Daniel R. Crawford
+Title: Chief Operating Officer
+Date: February 10, 2024
+
+CASCADE ANALYTICS INC.
+By: ___________________________
+Name: Sara J. Lindström
+Title: General Counsel
+Date: February 10, 2024
