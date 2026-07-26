@@ -1,39 +1,68 @@
-# ⚖️ LawBuddy — Legal Contract RAG System
+# LawBuddy — Legal Contract RAG & Retrieval Engine
 
-[![Python](https://img.shields.io/badge/Python-3.10+-blue.svg?style=for-the-badge&logo=python)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.10+-3776AB.svg?style=for-the-badge&logo=python)](https://www.python.org/)
 [![ChromaDB](https://img.shields.io/badge/VectorDB-ChromaDB-purple.svg?style=for-the-badge)](https://www.trychroma.com/)
-[![Google Gemini API](https://img.shields.io/badge/Gemini_API-v1.5-orange.svg?style=for-the-badge&logo=google)](https://deepmind.google/technologies/gemini/)
+[![Google Gemini](https://img.shields.io/badge/Google_Gemini-v1.5_Pro-4285F4.svg?style=for-the-badge&logo=google)](https://deepmind.google/technologies/gemini/)
+[![Sentence Transformers](https://img.shields.io/badge/Embeddings-all--MiniLM--L6--v2-blue.svg?style=for-the-badge)](https://huggingface.co/sentence-transformers)
 
-> **A specialized legal document retrieval and question-answering system using Retrieval-Augmented Generation (RAG).** Indexes NDAs, employment contracts, and case memos using `all-MiniLM-L6-v2` 384-dimensional vector embeddings into ChromaDB for constrained context extraction via Gemini API.
+A domain-specific legal document question-answering platform built on a **Retrieval-Augmented Generation (RAG)** pipeline. **LawBuddy** indexes NDAs, employment agreements, case memos, and corporate bylaws into ChromaDB vector stores, enabling natural language legal contract queries backed by exact source citations.
 
 ---
 
-## 💡 RAG Architecture
+## 📌 Executive Overview
+
+Reviewing lengthy legal contracts to verify non-compete durations, liability caps, and confidentiality obligations is time-consuming. **LawBuddy** indexes legal documents into dense vector spaces, retrieving relevant contract clauses and passing constrained context to the Gemini API for precise, hallucination-free answers.
+
+---
+
+## 🏗️ RAG Pipeline Architecture
 
 ```mermaid
-graph LR
-    Doc[PDF/TXT Contracts] --> Chunk[Text Chunking & Normalization]
-    Chunk --> Embed[SentenceTransformer Embeddings]
-    Embed --> VectorDB[(Chroma Vector DB)]
-    Query[User Legal Question] --> VectorDB
-    VectorDB --> Context[Top-K Legal Clauses]
-    Context --> Gemini[Gemini API Constrained Generation]
-    Gemini --> Answer[Verified Legal Answer with Citations]
+flowchart LR
+    Docs[Legal PDF/TXT Files] --> Ingestion[Document Ingestion & Chunking]
+    Ingestion --> Embeddings[SentenceTransformers Embedding Engine]
+    Embeddings --> VectorDB[(ChromaDB Vector Store)]
+    
+    UserQuery[Legal Question] --> VectorDB
+    VectorDB --> TopK[Top-K Relevant Contract Excerpts]
+    TopK --> Gemini[Gemini API Constrained Generation]
+    Gemini --> FinalAnswer[Answer with Source Citations]
 ```
 
 ---
 
-## 🧮 Vector Cosine Similarity Metric
+## ✨ Key Feature Modules
 
-$$\cos(\theta) = \frac{\mathbf{A} \cdot \mathbf{B}}{\|\mathbf{A}\| \|\mathbf{B}\|} = \frac{\sum_{i=1}^{384} A_i B_i}{\sqrt{\sum_{i=1}^{384} A_i^2} \sqrt{\sum_{i=1}^{384} B_i^2}}$$
+* **Document Drag-and-Drop Ingestion**: Parses and processes PDF and TXT contract files.
+* **Vector Similarity Search**: Converts queries into 384-dimensional embeddings using `all-MiniLM-L6-v2` for semantic clause matching.
+* **Source Citation Cards**: Highlights the exact page numbers and document excerpts used to generate each answer.
 
 ---
 
-## 🛠️ Setup
+## 🚀 Getting Started
 
+### Prerequisites
+* **Python**: `v3.10` or higher
+
+### Environment Setup
+Create a `.env` file:
+
+```env
+GEMINI_API_KEY=your_google_gemini_api_key
+PORT=8000
+```
+
+### Installation
 ```bash
 git clone https://github.com/KrishnaKanhaiya1/LawBuddy.git
 cd LawBuddy
+
 pip install -r requirements.txt
 python server.py
 ```
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
